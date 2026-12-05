@@ -23,3 +23,6 @@
     }
   ]
 }
+curl -L -A "Mozilla/5.0" \
+"http://www.elahmad.com/tv/m3u8/online_tv.m3u8?id=alkass1" \
+-o alkass1.m3u8
